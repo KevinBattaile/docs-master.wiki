@@ -1,0 +1,3 @@
+The Governor is an experiment state manager: it manages the transitions between different positioners positions in a beamline endstation in a safe and reliable way. 
+
+Its source code, which is beamline-agnostic, can be found [in this repository](https://gitlab.nsls2.bnl.gov/governor/governor). Configuration files, which are beamline-specific, are kept [here](https://gitlab.nsls2.bnl.gov/nyx/xf19id1-ioc2/tree/master/governor) for NYX.
