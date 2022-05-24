@@ -8,7 +8,7 @@ List of pages:
 * [Bluesky](bluesky)
 * [Pilatus detector](pilatus)
 * [Governor](governor)
-* [Vector Scanning](https://gitlab.nsls2.bnl.gov/nyx/galil-mc/blob/master/VECTOR.md)
+* [Vector Scanning](https://github.com/KevinBattaile/galil-mc/blob/master/VECTOR.md)
 * [Zebra Box](zebra-box)
 
 Proposal:
